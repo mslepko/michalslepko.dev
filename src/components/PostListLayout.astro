@@ -11,7 +11,7 @@ const { posts, currentPage, lastPage } = Astro.props
   {posts.map(({ id, data }) => (
     <a class="hover:underline" href={`/snippets/${id}/`}>
       <section
-        class="relative rounded-lg shadow-sm bg-lightest dark:bg-dark/30 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300
+        class="relative rounded-lg shadow-xs bg-lightest dark:bg-dark/30 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300
           flex flex-col justify-between p-1"
       >
         <div class="mx-auto w-full">
@@ -30,7 +30,7 @@ const { posts, currentPage, lastPage } = Astro.props
           >
             {formatDate(data.published)}
           </time>
-          <h3 class="text-xl text-black font-semibold m-0">{data.title}</h3>
+          <h3 class="text-xl font-semibold m-0">{data.title}</h3>
         </header>
       </section>
     </a>

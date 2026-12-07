@@ -1,3 +1,5 @@
+@reference "./global.css";
+
 .bm-burger-button {
   position: relative;
   width: 20px;

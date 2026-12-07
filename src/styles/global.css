@@ -1,6 +1,36 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@config "../../tailwind.config.js";
+
+/* v4 compatibility: keep the v3 behaviour this site was designed with */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* tailwind.config.js sets gray, blue and purple to single colours, which in v3
+   replaced the default scales (so classes like text-gray-500 did nothing).
+   Drop the default scales again so those classes keep doing nothing. */
+@theme {
+  --color-gray-*: initial;
+  --color-blue-*: initial;
+  --color-purple-*: initial;
+}
+
+/* v3 config: container padding 2rem, 3rem from md up (no auto-centering).
+   Kept in the components layer, as in v3, so p-* / px-* utilities on the
+   same element still win. */
+@layer components {
+  .container {
+    padding-inline: 2rem;
+    @media (width >= 48rem) {
+      padding-inline: 3rem;
+    }
+  }
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
 
 input.light-blue::placeholder {
   @apply text-dark;
@@ -14,17 +44,17 @@ input.light-blue::placeholder {
 }
 
 pre {
-  @apply my-10 shadow-lg whitespace-pre-line;
+  @apply shadow-lg whitespace-pre-line;
 }
 code {
-  @apply rounded block bg-gray text-white p-10;
+  @apply rounded-sm block bg-gray text-white p-10;
 }
 
 @layer base {
   /* Pagination */
   .pagination-prev,
   .pagination-next {
-    @apply p-3 text-base font-semibold capitalize border border-transparent hover:border-gray hover:rounded max-w-sm;
+    @apply p-3 text-base font-semibold capitalize border border-transparent hover:border-gray hover:rounded-sm max-w-sm;
   }
 
   .pagination-next {
