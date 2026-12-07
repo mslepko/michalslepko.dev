@@ -17,7 +17,7 @@ const pages = Array.from({ length: lastPage }, (_, index) => index + 1)
       <a
         href={url}
         class={`relative rounded-md border border-blue shadow-xs px-4 py-2 text-sm ${
-          isSelected ? "bg-blue-500 text-white" : "bg-white text-blue-500"
+          isSelected ? "text-white" : "bg-white"
         }${disableClass}`}
         aria-current={isSelected ? "page" : undefined}
       >
