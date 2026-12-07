@@ -12,6 +12,8 @@ Pages and static components are `.astro` files. React (`.jsx`) is only used for 
 
 The project requires **Node.js 24** (specified in `.nvmrc`; Astro 7 needs Node >= 22.23.4). Use `nvm use` to activate the correct version before running any npm commands.
 
+In Claude Code cloud sessions on the `michalslepko.dev` environment, its setup script does this for you: it puts the image's preinstalled Node 24 (`/opt/node24`) ahead of Node 22 on `PATH` and runs `npm ci`. A shell started before the script ran may still be on Node 22; check with `node -v`, and run `export PATH="/opt/node24/bin:$PATH"` if needed. The script lives in the environment settings, not in this repo.
+
 ### Key commands
 
 All standard commands are in `package.json` scripts:
