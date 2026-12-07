@@ -4,7 +4,7 @@
 
 ### Overview
 
-This is **michalslepko.dev**, a personal portfolio/blog site built with **Astro 7**, **React 18** (interactive islands only) and **TailwindCSS 3**. It is a single-package static site with no backend, no database, and no Docker. Blog content lives as MDX files in `src/content/snippets/` and is loaded through the `snippets` content collection defined in `src/content.config.js`.
+This is **michalslepko.dev**, a personal portfolio/blog site built with **Astro 7**, **React 19** (interactive islands only) and **TailwindCSS 3**. It is a single-package static site with no backend, no database, and no Docker. Blog content lives as MDX files in `src/content/snippets/` and is loaded through the `snippets` content collection defined in `src/content.config.js`.
 
 Pages and static components are `.astro` files. React (`.jsx`) is only used for the interactive parts, hydrated with `client:*` directives: the theme toggle, the mobile menu (`react-burger-menu`), the typed hero (`react-typed`) and the contact form.
 
