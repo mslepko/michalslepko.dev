@@ -1,14 +1,8 @@
+// Theme values loaded by src/styles/global.css via @config (Tailwind v4).
+// Dark mode and the container padding are defined in that CSS file.
 export default {
-  darkMode: "class",
   content: ["./src/**/*.{astro,html,js,jsx,md,mdx,svg}"],
   theme: {
-    container: {
-      padding: {
-        DEFAULT: "2rem",
-        sm: "2rem",
-        md: "3rem",
-      },
-    },
     extend: {
       colors: {
         "dark-blue": "rgb(17, 29, 44)",

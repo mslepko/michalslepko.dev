@@ -24,9 +24,7 @@ Table Of Contents:
 /**********************/
 /*     Core Setup     */
 /**********************/
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@reference "./global.css";
 
 /***********************/
 /*    Global Styles    */
@@ -220,7 +218,7 @@ Table Of Contents:
 /************************/
 @layer components {
   .box {
-    @apply flex flex-col bg-lightest dark:bg-dark/30 rounded-lg p-8 shadow-sm justify-start h-full overflow-hidden;
+    @apply flex flex-col bg-lightest dark:bg-dark/30 rounded-lg p-8 shadow-xs justify-start h-full overflow-hidden;
   }
   .profile-icon {
     @apply fill-mid group-hover:fill-darkest dark:fill-light dark:group-hover:fill-lightest transition-all duration-150 ease-in-out;
@@ -298,7 +296,7 @@ Table Of Contents:
   }
   input,
   textarea {
-    @apply w-full mt-2 py-3 px-3 rounded-lg border focus:outline-none focus:border-mid dark:focus:border-light bg-lightest dark:bg-darkest border-light dark:border-dark text-dark dark:text-light;
+    @apply w-full mt-2 py-3 px-3 rounded-lg border focus:outline-hidden focus:border-mid dark:focus:border-light bg-lightest dark:bg-darkest border-light dark:border-dark text-dark dark:text-light;
   }
 }
 

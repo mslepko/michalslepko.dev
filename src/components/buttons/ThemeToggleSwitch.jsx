@@ -38,7 +38,7 @@ export default function ThemeSwitch() {
     if (currentTheme === "light") {
       return (
         <svg
-          className="w-6 h-6 text-light"
+          className="w-6 h-6"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
@@ -54,7 +54,7 @@ export default function ThemeSwitch() {
     } else {
       return (
         <svg
-          className="w-6 h-6 text-mid"
+          className="w-6 h-6"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
