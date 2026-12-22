@@ -1,4 +1,4 @@
-import Project1Image from "../images/projects/notitasks.png"
+import NotiTasksImage from "../images/projects/notitasks-ios.png"
 import Project2Image from "../images/projects/wp_care_plans.png"
 import Project3Image from "../images/projects/notion_widgets.png"
 import Project4Image from "../images/projects/phpunserialize.png"
@@ -20,6 +20,16 @@ export const WORK_TYPES = [
 ]
 
 export const projects = [
+  {
+    image: NotiTasksImage,
+    title: "NotiTasks",
+    description:
+      "See what’s due and tick off Notion tasks from your iPhone or iPad home screen. Connect your existing database and choose a saved view for each widget. Keep today’s deadlines alongside a list of tasks for a single project. If you’re offline, NotiTasks syncs your changes with Notion when you reconnect. The free version includes unlimited widgets and two saved views.",
+    url: "https://apps.apple.com/us/app/notitasks/id6762809804",
+    workType: "mobile-app",
+    applicationCategory: "ProductivityApplication",
+    operatingSystem: ["iOS 18 or later", "iPadOS 18 or later"],
+  },
   {
     image: Project11Image,
     title: "Pi Champ",
@@ -108,14 +118,6 @@ export const projects = [
       "A professional landing page showcasing comprehensive WordPress maintenance and support services. Features include automated security monitoring, performance optimization, regular backups, and 24/7 technical support. Built with semantic HTML5, jQuery for interactive elements, and responsive CSS3 for optimal mobile experience. Designed to convert visitors into long-term WordPress care clients with clear service offerings and trust indicators.",
     url: "https://wp-maintenance.pro/",
     github: "https://github.com/rootscopeltd/wp.rootscope.dev",
-    workType: "saas",
-  },
-  {
-    image: Project1Image,
-    title: "NotiTasks",
-    description:
-      "A comprehensive task management solution designed specifically for Notion users. This productivity tool streamlines task organization with intuitive features including drag-and-drop functionality, priority tagging, and deadline tracking. Built with modern web technologies including Next.js for optimal performance, TailwindCSS for responsive design, ChakraUI for accessible components, and Supabase for real-time database functionality. Perfect for developers and teams looking to enhance their Notion workflow with advanced task management capabilities.",
-    url: "https://notitasks.com/",
     workType: "saas",
   },
 ]

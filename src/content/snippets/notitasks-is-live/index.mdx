@@ -1,0 +1,62 @@
+---
+title: "NotiTasks is live: Notion tasks on your home screen"
+description: "I built NotiTasks so I could see what’s due and tick off Notion tasks from my iPhone or iPad home screen, even offline."
+published: 2026-12-22
+hero_image: "./img/iphone-widget.webp"
+---
+
+import { Image } from "astro:assets"
+import iphoneWidget from "./img/iphone-widget.webp"
+import todayFilter from "./img/today-filter.webp"
+import ipadWidget from "./img/ipad-widget.webp"
+
+<div class="mx-auto max-w-2xl">
+
+I keep my tasks in a Notion database. I lost count of how many times a day I’d open Notion on my phone, find the right view, tick one box and close it again.
+
+So I built [NotiTasks](https://notitasks.com/). It’s now on the App Store for iPhone and iPad.
+
+Once I’ve sent an invoice, I tap the circle next to that task on my home screen. NotiTasks ticks it off in Notion.
+
+Each widget shows a saved view of my database. I filter my “Today” widget by due date and the one next to it by project.
+
+<div class="mx-auto my-6 grid max-w-xl gap-4 sm:grid-cols-2">
+  <Image
+    src={iphoneWidget}
+    alt="An iPhone home screen with the invoice task ticked off in the NotiTasks widget"
+    class="mx-auto w-full max-w-xs rounded-xl"
+    width={320}
+    densities={[1, 2]}
+  />
+  <Image
+    src={todayFilter}
+    alt="The Today view in NotiTasks with the Due filter set to “is today”"
+    class="mx-auto w-full max-w-xs rounded-xl"
+    width={320}
+    densities={[1, 2]}
+  />
+</div>
+
+To [set up your first widget](https://notitasks.com/notion-widget-setup/), connect Notion and choose your database. Tell NotiTasks which property holds the task name and which checkbox or status means done. Due dates and priorities are optional.
+
+Widgets come in small, medium and large. On iPad, there’s also an extra-large, two-column option.
+
+<Image
+  src={ipadWidget}
+  alt="An extra-large NotiTasks widget showing two columns of tasks and due dates on an iPad"
+  class="my-6 w-full rounded-xl"
+  width={672}
+  densities={[1, 2]}
+/>
+
+Offline, you can still tick off tasks from your last sync. They stay crossed out until NotiTasks can update Notion.
+
+Your tasks go straight from Notion to your device. You don’t need another account, and I’ve left out analytics and tracking.
+
+The free version includes unlimited widgets and two saved views. Pro unlocks unlimited views with a monthly or yearly subscription or a one-off lifetime purchase.
+
+[Download NotiTasks on the App Store](https://apps.apple.com/app/notitasks/id6762809804) for iOS 18+ or iPadOS 18+.
+
+NotiTasks is an independent app and isn’t affiliated with Notion.
+
+</div>

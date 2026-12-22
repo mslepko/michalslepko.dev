@@ -27,8 +27,9 @@ const portfolioSchema = {
       "@type": "SoftwareApplication",
       name: project.title,
       description: project.description,
-      applicationCategory: "DeveloperApplication",
-      operatingSystem: "Web Browser",
+      applicationCategory:
+        project.applicationCategory ?? "DeveloperApplication",
+      operatingSystem: project.operatingSystem ?? "Web Browser",
       offers: {
         "@type": "Offer",
         price: "0",
