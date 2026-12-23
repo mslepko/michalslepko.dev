@@ -6,7 +6,7 @@ const { link, thumb, followers } = Astro.props
 let hasThumb = thumb ? true : false
 let hasFollowers = followers ? true : false
 let classes =
-  "flex items-center w-full p-4 text-dark bg-white rounded-lg shadow-md dark:text-gray-400 flex-col md:flex-row transition-all duration-500 hover:bg-mint hover:scale-105"
+  "flex items-center w-full p-4 text-dark bg-white rounded-lg shadow-md flex-col md:flex-row transition-all duration-500 hover:bg-mint hover:scale-105"
 
 if (hasFollowers) {
   classes += " justify-between"

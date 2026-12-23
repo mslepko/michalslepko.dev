@@ -25,7 +25,7 @@ const { posts, currentPage, lastPage } = Astro.props
         </div>
         <header class="text-center p-5 flex-1 flex-col justify-center rounded-b-lg">
           <time
-            class="text-gray-500 font-light text-base"
+            class="font-light text-base"
             datetime={data.published.toISOString()}
           >
             {formatDate(data.published)}
